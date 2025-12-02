@@ -1,0 +1,99 @@
+/* —— Global —— */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffe6f2; /* light baby pink */
+    margin: 0;
+    padding: 0;
+    color: #444;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 36px;
+    color: #d63384; /* darker pink */
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* —— Card —— */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2); /* soft pink shadow */
+    border: 1px solid #ffb3d9; /* soft border */
+    animation: fadeIn 0.5s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* —— Inputs and Buttons —— */
+input, button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 12px;
+    border: none;
+    outline: none;
+}
+
+/* Input Style */
+input {
+    background: #ffe6f7; /* very light pink */
+    border: 1px solid #ff99cc;
+}
+
+input::placeholder {
+    color: #cc6699;
+}
+
+/* Button Style */
+button {
+    background: #ff99cc; /* baby pink */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background: #ff70b8;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.3);
+}
+
+/* —— Movie List Items —— */
+.movie-item {
+    background: #ffffff;
+    margin-top: 18px;
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid #ffb3d9;
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.15);
+    transition: 0.3s ease;
+}
+
+.movie-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255, 105, 180, 0.25);
+}
+
+.movie-item h3 {
+    margin: 0 0 6px 0;
+    color: #d63384;
+}
+
+/* —— Search bar —— */
+#search-input {
+    margin: 15px 0;
+}
